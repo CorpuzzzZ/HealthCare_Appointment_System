@@ -11,7 +11,7 @@
             <div class="d-flex justify-content-between align-items-end">
                 <div>
                     <h1 class="h3 fw-bold text-dark mb-1">
-                        Welcome back, <span class="text-primary">{{ Auth::user()->first_name }}</span>!
+                        Welcome backs, <span class="text-primary">{{ Auth::user()->first_name }}</span>!
                     </h1>
                     <p class="text-muted fs-5">Here's an overview of your health appointments today.</p>
                 </div>
